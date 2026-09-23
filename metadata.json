@@ -1,0 +1,7 @@
+{
+  "name": "Final Clue",
+  "description": "Multi-agent case-linkage & evidence-triage system for cold cases with advanced analytics and audit logging",
+  "version": "1.0.0",
+  "author": "Akullganesh19",
+  "type": "application"
+}
